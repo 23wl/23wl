@@ -9,9 +9,14 @@ No activity tracked
 
 <!--END_SECTION:waka-->
 
-if you like what i do, maybe consider buying me a coffee/tea 🥺👉👈
+## contact
 
-<a href="https://www.buymeacoffee.com/23wl" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-red.png" alt="Buy Me A Coffee" width="150" ></a>
+- email: [23wl@proton.me](mailto:23wl@proton.me)
+- discord: cjsqv
+- instagram: [@ericccc755](https://instagram.com/ericccc755)
+- telegram: [@wl23I](https://t.me/wl23I)
+- spotify: [profile](https://open.spotify.com/user/31pbhyb52cmgmxnpi7cmamnt37mm)
+- github: [@23wl](https://github.com/23wl)
 
 🚧 **my todoist stats:**
 <!-- TODO-IST:START -->
