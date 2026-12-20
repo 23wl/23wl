@@ -1,3 +1,5 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0a0a0a,121212,c6ff3d&height=120&section=header&text=23wl&fontSize=48&fontColor=c6ff3d&animation=twinkling&fontAlignY=38" width="100%"/>
+
 <div align="center">
 <a href="https://github.com/23wl">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2600&pause=900&color=C6FF3D&center=true&vCenter=true&width=560&lines=23wl;Developer+%26+Builder;01100011+01101111+01100100+01100101" alt="typing banner"/>
@@ -43,8 +45,6 @@ currently_building:
 <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=23wl&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=C6FF3D&icon_color=C6FF3D&text_color=c9d1d9&include_all_commits=true&count_private=true"/>
 &nbsp;
 <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=23wl&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=C6FF3D&text_color=c9d1d9"/>
-<br/><br/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=23wl&bg_color=0d1117&color=C6FF3D&line=C6FF3D&point=c9d1d9&area=true&area_color=C6FF3D&hide_border=true&custom_title=Contribution%20Activity" width="95%"/>
 </div>
 
 <br/>
